@@ -1,0 +1,649 @@
+/* Playfair Display */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display+SC:wght@700&display=swap");
+
+/* Roboto */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300&display=swap");
+
+:root {
+  --main-color: #239b7e;
+  --main-font: "Playfair Display SC", serif;
+  --primary-font: "Roboto", sans-serif;
+  --para-color: #716d6d;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --navbar-- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--main-font);
+  padding: 20px;
+  font-weight: bold;
+  flex-wrap: wrap;
+}
+
+.logo {
+  margin-left: 5rem;
+}
+
+.burger {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-right: 5rem;
+}
+
+.burger span {
+  border: 2px solid var(--main-color);
+  height: 1px;
+  width: 40px;
+  margin: 2px;
+}
+
+/* --header-- */
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  margin-top: 2rem;
+}
+
+.main-heading {
+  font-size: 4rem;
+  font-family: var(--main-font);
+  transform: translateY(-40px);
+  color: #00000097;
+  line-height: 5rem;
+}
+
+.main-heading span {
+  color: #000;
+}
+
+.primary-head {
+  color: var(--para-color);
+  line-height: 25px;
+  max-width: 500px;
+  font-family: var(--primary-font);
+  margin-bottom: 1rem;
+}
+
+.btn-fill {
+  background-color: var(--main-color);
+  color: var(--white);
+  border: none;
+  padding: 12px 20px;
+  margin-right: 10px;
+  transition: all 0.5s ease;
+}
+
+.btn-fill:hover {
+  background-color: var(--white);
+  color: var(--main-color);
+  border: 1px solid var(--main-color);
+}
+
+.btn-outline {
+  color: var(--main-color);
+  border: 2px solid var(--main-color);
+  background-color: var(--white);
+  padding: 12px 20px;
+  margin-right: 10px;
+  transition: all 0.5s ease;
+}
+
+.btn-outline:hover {
+  background-color: var(--main-color);
+  color: var(--white);
+}
+
+.img-ctn {
+  border-radius: 50%;
+  box-shadow: 4px 7px 5px 2px #bcbaba;
+}
+
+.img-ctn img {
+  border-radius: 100%;
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* --sales-offer-- */
+.sale {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.sale-img {
+  border-radius: 50%;
+  box-shadow: 4px 7px 5px 2px #bcbaba;
+}
+
+.sale-img img {
+  border-radius: 100%;
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* --product-- */
+.products {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.product-head {
+  font-family: var(--primary-font);
+  font-size: 2rem;
+  margin-bottom: 3rem;
+}
+
+.product-categories button {
+  margin-right: 20px;
+  margin-bottom: 2rem;
+}
+
+.btn-outline.active {
+  border: 2px solid var(--main-color);
+  color: var(--main-color);
+  background: transparent;
+  padding: 10px 20px;
+  transition: all 0.5s ease;
+}
+
+.btn-outline.active:hover {
+  background: var(--main-color);
+  color: #fff;
+}
+
+.items-ctn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.item {
+  margin: 20px;
+}
+
+.item-img {
+  background: #ebf1f0;
+  padding: 40px;
+  margin-right: 20px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.item-img img {
+  width: 150px;
+  height: 200px;
+}
+
+.item-name,
+.item-price,
+.view-item {
+  font-family: var(--primary-font);
+  margin-bottom: 10px;
+}
+
+.view-item {
+  text-decoration: none;
+  border-bottom: 1px solid var(--main-color);
+  color: var(--main-color);
+}
+
+/* --customer review-- */
+.customer-review-ctn {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 7rem;
+}
+
+.customer {
+  text-align: center;
+}
+
+.customer-img img {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  object-fit: cover;
+  object-position: center;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.customer-head {
+  font-family: var(--primary-font);
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-top: 10rem;
+}
+
+.customer-review {
+  font-size: 12px;
+  margin-top: 20px;
+  max-width: 200px;
+  text-align: center;
+  margin: 10px;
+  font-family: var(--primary-font);
+  font-size: 1rem;
+}
+
+/* --footer-- */
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #000;
+  height: 100vh;
+  color: var(--white);
+  font-family: var(--primary-font);
+  margin-top: 10rem;
+}
+
+.foot-head {
+  margin-bottom: 3rem;
+}
+
+.foot-primary-head {
+  font-weight: normal;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* ========================================
+   MEDIA QUERIES - RESPONSIVE DESIGN
+   ======================================== */
+
+/* Extra Large Devices (Large Desktops, 1400px and down) */
+@media (max-width: 1400px) {
+  .main-heading {
+    font-size: 3.5rem;
+    line-height: 4.5rem;
+  }
+}
+
+/* Large Devices (Desktops, 1200px and down) */
+@media (max-width: 1200px) {
+  .logo {
+    margin-left: 3rem;
+  }
+
+  .burger {
+    margin-right: 3rem;
+  }
+
+  .main-heading {
+    font-size: 3rem;
+    line-height: 4rem;
+  }
+
+  .img-ctn img,
+  .sale-img img {
+    width: 350px;
+    height: 350px;
+  }
+}
+
+/* Medium Devices (Tablets, 992px and down) */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 15px;
+  }
+
+  .logo {
+    margin-left: 2rem;
+  }
+
+  .burger {
+    margin-right: 2rem;
+  }
+
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 2rem 0;
+  }
+
+  .main-heading {
+    font-size: 2.5rem;
+    line-height: 3.5rem;
+    text-align: center;
+    transform: translateY(0);
+  }
+
+  .primary-head {
+    text-align: center;
+    max-width: 90%;
+    margin: 0 auto 1rem;
+  }
+
+  .header .btn-ctn {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .img-ctn img,
+  .sale-img img {
+    width: 300px;
+    height: 300px;
+  }
+
+  .sale {
+    flex-direction: column-reverse;
+    padding: 2rem 0;
+  }
+
+  .sale-img {
+    margin-bottom: 2rem;
+  }
+
+  .product-head {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .items-ctn {
+    max-width: 100%;
+  }
+
+  .customer-review-ctn {
+    flex-direction: column;
+    margin-top: 4rem;
+  }
+
+  .customer {
+    margin-bottom: 3rem;
+  }
+
+  footer {
+    height: auto;
+    flex-direction: column;
+    padding: 3rem 0;
+  }
+
+  footer>div {
+    margin-bottom: 2rem;
+  }
+}
+
+/* Small Devices (Landscape Phones, 768px and down) */
+@media (max-width: 768px) {
+  .logo {
+    margin-left: 1rem;
+  }
+
+  .burger {
+    margin-right: 1rem;
+  }
+
+  .burger span {
+    width: 35px;
+  }
+
+  .main-heading {
+    font-size: 2rem;
+    line-height: 3rem;
+  }
+
+  .primary-head {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .btn-fill,
+  .btn-outline {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+
+  .img-ctn img,
+  .sale-img img {
+    width: 250px;
+    height: 250px;
+  }
+
+  .product-head {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .product-categories button {
+    margin-right: 15px;
+    margin-bottom: 1.5rem;
+  }
+
+  .item-img {
+    padding: 30px;
+  }
+
+  .item-img img {
+    width: 120px;
+    height: 160px;
+  }
+
+  .customer-head {
+    font-size: 1.5rem;
+    margin-top: 5rem;
+  }
+
+  .customer {
+    margin-bottom: 2.5rem;
+  }
+
+  .customer-img img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .customer-review {
+    font-size: 0.9rem;
+  }
+}
+
+/* Extra Small Devices (Portrait Phones, 576px and down) */
+@media (max-width: 576px) {
+  .navbar {
+    padding: 10px;
+  }
+
+  .logo {
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+  }
+
+  .burger {
+    margin-right: 0.5rem;
+  }
+
+  .burger span {
+    width: 30px;
+  }
+
+  .header {
+    margin-top: 1rem;
+    padding: 1rem;
+  }
+
+  .main-heading {
+    font-size: 1.8rem;
+    line-height: 2.5rem;
+  }
+
+  .primary-head {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  .btn-fill,
+  .btn-outline {
+    padding: 8px 14px;
+    font-size: 13px;
+    margin-right: 5px;
+    margin-bottom: 10px;
+  }
+
+  .img-ctn img,
+  .sale-img img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .sale {
+    padding: 1rem;
+  }
+
+  .product-head {
+    font-size: 1.3rem;
+  }
+
+  .product-categories {
+    text-align: center;
+  }
+
+  .product-categories button {
+    margin-right: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .items-ctn {
+    padding: 10px;
+  }
+
+  .item {
+    margin: 15px 5px;
+  }
+
+  .item-img {
+    padding: 20px;
+  }
+
+  .item-img img {
+    width: 100px;
+    height: 140px;
+  }
+
+  .customer-head {
+    font-size: 1.3rem;
+    margin-top: 3rem;
+  }
+
+  .customer {
+    margin-bottom: 2rem;
+  }
+
+  .customer-img img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .customer-review {
+    font-size: 0.85rem;
+    max-width: 180px;
+  }
+
+  footer {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .foot-head {
+    margin-bottom: 2rem;
+    font-size: 1rem;
+  }
+
+  .foot-primary-head {
+    font-size: 13px;
+  }
+}
+
+/* Very Small Devices (Small Portrait Phones, 480px and down) */
+@media (max-width: 480px) {
+  .main-heading {
+    font-size: 1.5rem;
+    line-height: 2.2rem;
+  }
+
+  .primary-head {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .btn-fill,
+  .btn-outline {
+    padding: 6px 12px;
+    font-size: 12px;
+    display: inline-block;
+  }
+
+  .img-ctn img,
+  .sale-img img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .product-head {
+    font-size: 1.2rem;
+  }
+
+  .product-categories button {
+    font-size: 12px;
+  }
+
+  .item-img img {
+    width: 90px;
+    height: 120px;
+  }
+
+  .item-name {
+    font-size: 14px;
+  }
+
+  .item-price {
+    font-size: 13px;
+  }
+
+  .view-item {
+    font-size: 12px;
+  }
+
+  .customer-head {
+    font-size: 1.1rem;
+  }
+
+  .customer-img img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .customer-review {
+    font-size: 0.8rem;
+    max-width: 160px;
+  }
+}
